@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ✏️ CHANGE: Replace YOUR NAME with your real name -->
+  <title>Sajid Ali | Software Engineer & AI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <!-- ✏️ CHANGE: Replace YOUR NAME with your real name initials/name -->
+    <a href="#hero" class="nav-brand">&lt;<span>Sajid Ali</span>/&gt;</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#playground">Playground</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <!-- ✏️ CHANGE: Link to your resume PDF -->
+    <a href="https://drive.google.com/file/d/1JJJFHiYrERyL5X82oX2v6AX0owHaeFdW/view?usp=sharing" target="_blank" class="nav-resume">Resume ↗</a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 1 — HERO
+═══════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-inner">
+    <div class="hero-left">
+
+      <div class="hero-badge">Open to Opportunities — Bangalore, India</div>
+
+      <!-- ✏️ CHANGE: Replace "YOUR NAME" with your real name -->
+      <h1 class="hero-name">Hi, I'm <span class="accent">Sajid Ali.</span></h1>
+
+      <!-- Roles cycle via script.js → typingTexts array -->
+      <div class="hero-typing-wrap">
+        I am <span id="typed-text"></span><span class="cursor-blink">|</span>
+      </div>
+
+      <p class="hero-desc">
+        Computer Science undergraduate passionate about building
+        AI-driven solutions — from deep learning models to generative AI applications
+        that solve real-world problems with clean, scalable code.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects ↗</a>
+        <!-- ✏️ CHANGE: Link to your resume PDF -->
+        <a href="https://drive.google.com/file/d/1JJJFHiYrERyL5X82oX2v6AX0owHaeFdW/view?usp=sharing" target="_blank" class="btn-ghost">Download Resume</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item"><div class="num">9.54</div><div class="lbl">CGPA</div></div>
+        <div class="stat-item"><div class="num">3+</div><div class="lbl">AI Projects</div></div>
+        <div class="stat-item"><div class="num">1</div><div class="lbl">Internship</div></div>
+      </div>
+    </div>
+
+    <div class="hero-photo-col">
+      <div class="hero-photo-frame">
+        <!--
+          ✏️ CHANGE: Replace the div below with your actual photo:
+          <img src="profile.jpg" alt="YOUR NAME" style="width:100%;height:100%;object-fit:cover;" />
+        -->
+        <!-- <div class="hero-photo-img">YN</div> -->
+        <!-- <img src="images/sajidprofile.jpg" alt="Sajid Ali" style="width:100%;height:100%;object-fit:cover;"> -->
+        <div class="hero-photo-img"> <img src="Images/sajidprofile.jpg" alt="Sajid Ali"></div> 
+        <div class="hero-photo-glow"></div>
+        <div class="hero-code-tag">AI Developer</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">scroll</div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 2 — ABOUT
+═══════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+
+    <div class="section-label" data-reveal>About Me</div>
+    <h2 class="section-title" data-reveal>CS Undergrad Building <span>AI-Driven Solutions</span></h2>
+
+    <div class="about-grid">
+
+      <!-- LEFT: Highlights + Education -->
+      <div class="about-left" data-reveal>
+        <div class="about-highlights">
+          <div class="about-card">
+            <div class="icon">🎓</div>
+            <div class="title">CGPA</div>
+            <div class="val">9.54 — Integral University</div>
+          </div>
+          <div class="about-card">
+            <div class="icon">🤖</div>
+            <div class="title">Focus Area</div>
+            <div class="val">Generative AI & Deep Learning</div>
+          </div>
+          <div class="about-card">
+            <div class="icon">🏢</div>
+            <div class="title">Internship</div>
+            <div class="val">IBM Developer Skills Network</div>
+          </div>
+          <div class="about-card">
+            <div class="icon">📍</div>
+            <div class="title">Location</div>
+            <div class="val">Bangalore, India</div>
+          </div>
+        </div>
+
+        <!-- Education Timeline -->
+        <div class="edu-card">
+          <div class="edu-flag">🎓</div>
+          <div class="edu-info">
+            <label>B.Tech — Computer Science Engineering</label>
+            <div class="deg">B.Tech in Computer Science Engineering</div>
+            <div class="uni">Integral University, Lucknow</div>
+            <div class="year">2024 – 2028 &nbsp;·&nbsp; CGPA: 9.54 (till now)</div>
+          </div>
+        </div>
+
+        <div class="edu-card" style="margin-top:.8rem;">
+          <div class="edu-flag">🏫</div>
+          <div class="edu-info">
+            <label>Secondary Education</label>
+            <div class="deg">Class XII — 75% &nbsp;|&nbsp; Class X — 78%</div>
+            <div class="uni">DAV Public School, Punaichak, Patna</div>
+            <div class="year">2022 &nbsp;·&nbsp; 2020</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Bio -->
+      <div class="about-right">
+        <p class="about-lead" data-reveal>
+          I'm a Computer Science undergraduate at Integral University, Lucknow,
+          with a strong interest in software engineering and AI-driven solutions.
+        </p>
+        <p class="about-body" data-reveal data-d="1">
+          I have hands-on experience in Python development and building AI-based projects —
+          including chatbots, text-to-image generators, and fake news detection systems.
+          My academic performance (CGPA 9.54) reflects my commitment to both theory and
+          practical application.
+        </p>
+        <p class="about-body" data-reveal data-d="2">
+          Through my Generative AI internship at IBM Developer Skills Network, I worked with
+          CNNs, RNNs, Transformers, NLP pipelines, diffusion models, and API-based AI services —
+          solidifying my end-to-end understanding of modern AI systems.
+        </p>
+        <p class="about-body" data-reveal data-d="3">
+          I am passionate about developing scalable systems, Deep Learning, and Generative AI,
+          and I am always looking to contribute to innovative technology solutions that make
+          a real difference.
+          <!-- ✏️ ADD: Feel free to add more personal details here -->
+        </p>
+        <div class="about-tags" data-reveal>
+          <span class="about-tag">Python</span>
+          <span class="about-tag">Deep Learning</span>
+          <span class="about-tag">Generative AI</span>
+          <span class="about-tag">NLP</span>
+          <span class="about-tag">Problem Solving</span>
+          <span class="about-tag">Collaborative</span>
+          <span class="about-tag">Curious Learner</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 3 — SKILLS
+═══════════════════════════════════════════════ -->
+<section id="skills">
+  <div class="container">
+
+    <div class="section-label" data-reveal>Expertise</div>
+    <h2 class="section-title" data-reveal>Technical <span>Skills</span></h2>
+    <p class="section-sub" data-reveal>
+      A growing AI/ML toolkit — from Python fundamentals to production-level
+      deep learning systems and generative AI applications.
+    </p>
+
+    <div class="skills-cats" data-reveal>
+
+      <div class="skill-cat">
+        <div class="skill-cat-icon">🧠</div>
+        <div class="skill-cat-title">AI & Machine Learning</div>
+        <div class="skill-cat-sub">Core ML Expertise</div>
+        <div class="skill-chips">
+          <span class="skill-chip">Machine Learning</span>
+          <span class="skill-chip">Deep Learning</span>
+          <span class="skill-chip">ANN / CNN / RNN</span>
+          <span class="skill-chip">NLP Basics</span>
+          <span class="skill-chip">Generative AI</span>
+          <span class="skill-chip">LLM Basics</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="skill-cat-icon">🐍</div>
+        <div class="skill-cat-title">Programming Languages</div>
+        <div class="skill-cat-sub">Code I Write</div>
+        <div class="skill-chips">
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">Java (OOP)</span>
+          <span class="skill-chip">C++ (Basic)</span>
+          <span class="skill-chip">SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="skill-cat-icon">📦</div>
+        <div class="skill-cat-title">Libraries & Frameworks</div>
+        <div class="skill-cat-sub">Go-To Tools</div>
+        <div class="skill-chips">
+          <span class="skill-chip">PyTorch</span>
+          <span class="skill-chip">HuggingFace</span>
+          <span class="skill-chip">Transformers</span>
+          <span class="skill-chip">Diffusers</span>
+          <span class="skill-chip">NumPy</span>
+          <span class="skill-chip">Pandas</span>
+          <span class="skill-chip">Scikit-learn</span>
+          <span class="skill-chip">Matplotlib</span>
+          <span class="skill-chip">Gradio</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="skill-cat-icon">🛠️</div>
+        <div class="skill-cat-title">Tools & Platforms</div>
+        <div class="skill-cat-sub">Dev Environment</div>
+        <div class="skill-chips">
+          <span class="skill-chip">Google Colab</span>
+          <span class="skill-chip">VS Code</span>
+          <span class="skill-chip">Git / GitHub</span>
+          <span class="skill-chip">Jupyter Notebook</span>
+          <span class="skill-chip">MySQL</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="skill-cat-icon">💾</div>
+        <div class="skill-cat-title">Databases</div>
+        <div class="skill-cat-sub">Data Storage</div>
+        <div class="skill-chips">
+          <span class="skill-chip">SQL (Basic)</span>
+          <span class="skill-chip">MySQL</span>
+          <span class="skill-chip">Relational DB Concepts</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="skill-cat-icon">☁️</div>
+        <div class="skill-cat-title">Cloud & Concepts</div>
+        <div class="skill-cat-sub">Software Fundamentals</div>
+        <div class="skill-chips">
+          <span class="skill-chip">Cloud Computing</span>
+          <span class="skill-chip">API Integration</span>
+          <span class="skill-chip">OOP</span>
+          <span class="skill-chip">Problem Solving</span>
+          <span class="skill-chip">SDLC</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Proficiency bars -->
+    <div class="skill-bars" id="skill-bars-container" data-reveal>
+      <div class="sbar-item" style="--pct:82%">
+        <div class="sbar-header"><span class="sbar-name">Python</span><span class="sbar-pct">82</span></div>
+        <div class="sbar-track"><div class="sbar-fill"></div></div>
+      </div>
+      <div class="sbar-item" style="--pct:45%">
+        <div class="sbar-header"><span class="sbar-name">Machine Learning / Deep Learning</span><span class="sbar-pct"> 45</span></div>
+        <div class="sbar-track"><div class="sbar-fill"></div></div>
+      </div>
+      <div class="sbar-item" style="--pct:32%">
+        <div class="sbar-header"><span class="sbar-name">PyTorch & HuggingFace</span><span class="sbar-pct">32</span></div>
+        <div class="sbar-track"><div class="sbar-fill"></div></div>
+      </div>
+      <div class="sbar-item" style="--pct:40%">
+        <div class="sbar-header"><span class="sbar-name">Generative AI & LLMs</span><span class="sbar-pct">40</span></div>
+        <div class="sbar-track"><div class="sbar-fill"></div></div>
+      </div>
+      <div class="sbar-item" style="--pct:45%">
+        <div class="sbar-header"><span class="sbar-name">NLP & Text Processing</span><span class="sbar-pct">45</span></div>
+        <div class="sbar-track"><div class="sbar-fill"></div></div>
+      </div>
+      <div class="sbar-item" style="--pct:60%">
+        <div class="sbar-header"><span class="sbar-name">Java (OOP) / C++</span><span class="sbar-pct">60</span></div>
+        <div class="sbar-track"><div class="sbar-fill"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 4 — PROJECTS
+═══════════════════════════════════════════════ -->
+<section id="projects">
+  <div class="container">
+
+    <div class="section-label" data-reveal>Portfolio</div>
+    <h2 class="section-title" data-reveal>Featured <span>Projects</span></h2>
+    <p class="section-sub" data-reveal>
+      AI-powered applications built end-to-end — from model design to interactive UI deployment.
+    </p>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="proj-card" data-reveal style="--cpct:92%">
+        <div class="proj-header">
+          <div class="proj-icon">📰</div>
+          <span class="proj-company">Personal Project</span>
+        </div>
+        <div class="proj-title">Fake News Generator & Detection System</div>
+        <div class="proj-desc">
+          A BERT-based fake news detection system integrated with GPT-2 for generating
+          synthetic news, featuring a real-time Gradio UI for classification.
+        </div>
+        <ul class="proj-bullets">
+          <li>Built BERT classifier using HuggingFace Transformers & PyTorch</li>
+          <li>Integrated GPT-2 to generate synthetic news for testing</li>
+          <li>Real-time classification UI built with Gradio</li>
+        </ul>
+        <div class="proj-completion">
+          <div class="completion-header"><span>Completion</span><span class="completion-pct">92%</span></div>
+          <div class="completion-track"><div class="completion-fill"></div></div>
+        </div>
+        <div class="proj-stack">
+          <span class="stack-chip">Python</span>
+          <span class="stack-chip">NLP</span>
+          <span class="stack-chip">BERT</span>
+          <span class="stack-chip">GPT-2</span>
+          <span class="stack-chip">Gradio</span>
+          <span class="stack-chip">PyTorch</span>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="proj-card" data-reveal data-d="1" style="--cpct:90%">
+        <div class="proj-header">
+          <div class="proj-icon">🎨</div>
+          <span class="proj-company">Personal Project</span>
+        </div>
+        <div class="proj-title">Text-to-Image Generator</div>
+        <div class="proj-desc">
+          A text-to-image generation system powered by Stable Diffusion via HuggingFace
+          Diffusers, supporting 1–5 images per prompt through an interactive Gradio UI.
+        </div>
+        <ul class="proj-bullets">
+          <li>Developed using Stable Diffusion via HuggingFace Diffusers</li>
+          <li>Supports generating 1–5 images per text prompt</li>
+          <li>Interactive Gradio UI for real-time image generation</li>
+        </ul>
+        <div class="proj-completion">
+          <div class="completion-header"><span>Completion</span><span class="completion-pct">90%</span></div>
+          <div class="completion-track"><div class="completion-fill"></div></div>
+        </div>
+        <div class="proj-stack">
+          <span class="stack-chip">Python</span>
+          <span class="stack-chip">Stable Diffusion</span>
+          <span class="stack-chip">HuggingFace</span>
+          <span class="stack-chip">PyTorch</span>
+          <span class="stack-chip">Gradio</span>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="proj-card" data-reveal style="--cpct:88%">
+        <div class="proj-header">
+          <div class="proj-icon">🤖</div>
+          <span class="proj-company">Personal Project</span>
+        </div>
+        <div class="proj-title">AI Chatbot using Google Generative AI</div>
+        <div class="proj-desc">
+          An AI-powered chatbot built using Google's Gemini Flash model via the
+          Generative AI Python SDK — supporting dynamic text generation and
+          context-aware real-time human-AI interaction.
+        </div>
+        <ul class="proj-bullets">
+          <li>Powered by Google Gemini Flash via Generative AI SDK</li>
+          <li>Dynamic text generation & context-aware responses</li>
+          <li>Real-time human-AI conversational interface</li>
+        </ul>
+        <div class="proj-completion">
+          <div class="completion-header"><span>Completion</span><span class="completion-pct">88%</span></div>
+          <div class="completion-track"><div class="completion-fill"></div></div>
+        </div>
+        <div class="proj-stack">
+          <span class="stack-chip">Python</span>
+          <span class="stack-chip">Google Gemini API</span>
+          <span class="stack-chip">Generative AI SDK</span>
+        </div>
+      </div>
+
+      <!-- Project 4 — placeholder for your next project -->
+      <div class="proj-card" data-reveal data-d="1" style="--cpct:0%; border: 1px dashed var(--border2);">
+        <div class="proj-header">
+          <div class="proj-icon">➕</div>
+          <span class="proj-company">Coming Soon</span>
+        </div>
+        <div class="proj-title" style="color:var(--muted);">Your Next Project</div>
+        <div class="proj-desc" style="color:var(--muted);">
+          <!-- ✏️ ADD: Fill in your next project details here when ready -->
+          This slot is reserved for your next project. Add the title, description,
+          bullet points, and tech stack in index.html.
+        </div>
+        <ul class="proj-bullets">
+          <li style="color:var(--muted);">✏️ Key achievement #1</li>
+          <li style="color:var(--muted);">✏️ Key achievement #2</li>
+          <li style="color:var(--muted);">✏️ Key achievement #3</li>
+        </ul>
+        <div class="proj-completion">
+          <div class="completion-header"><span>Completion</span><span class="completion-pct">—</span></div>
+          <div class="completion-track"><div class="completion-fill"></div></div>
+        </div>
+        <div class="proj-stack">
+          <span class="stack-chip" style="color:var(--muted);">Tech 1</span>
+          <span class="stack-chip" style="color:var(--muted);">Tech 2</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 5 — EXPERIENCE
+═══════════════════════════════════════════════ -->
+<section id="experience">
+  <div class="container">
+
+    <div class="section-label" data-reveal>Career</div>
+    <h2 class="section-title" data-reveal>Work <span>Experience</span></h2>
+
+    <div class="exp-timeline">
+
+      <!-- Internship -->
+      <div class="exp-item" data-reveal>
+        <div class="exp-period">2026 <span class="exp-dot">●</span> Internship</div>
+        <div class="exp-role">Generative AI Intern</div>
+        <div class="exp-company"><strong>IBM Developer Skills Network</strong> · Virtual Internship</div>
+        <ul class="exp-bullets">
+          <li>Completed hands-on training in AI, Machine Learning, and Deep Learning — including CNNs, RNNs, Transformer architecture, Encoder-Decoder models, and attention mechanisms.</li>
+          <li>Applied NLP preprocessing techniques (stemming, lemmatization, tokenization) and activation functions to build ML pipelines.</li>
+          <li>Explored diffusion models and text-to-image generation concepts in depth.</li>
+          <li>Built and evaluated multiple AI/ML models using Python as part of practical learning assignments and projects.</li>
+          <li>Implemented API-based AI services and tested model responses using Google Colab environment.</li>
+        </ul>
+        <div class="exp-stack">
+          <span class="exp-chip">Python</span>
+          <span class="exp-chip">PyTorch</span>
+          <span class="exp-chip">HuggingFace</span>
+          <span class="exp-chip">NLP</span>
+          <span class="exp-chip">Diffusion Models</span>
+          <span class="exp-chip">Google Colab</span>
+        </div>
+      </div>
+
+      <!-- Placeholder for more experience -->
+      <div class="exp-item" data-reveal data-d="1">
+        <div class="exp-period">✏️ ADD MORE <span class="exp-dot">●</span> Future / Other Roles</div>
+        <div class="exp-role" style="color:var(--muted);">Your Next Role / Freelance / Open Source</div>
+        <div class="exp-company" style="color:var(--muted);">Company / Project Name · Context</div>
+        <ul class="exp-bullets">
+          <li style="color:var(--muted);">✏️ Add your experience here as you gain more.</li>
+          <li style="color:var(--muted);">✏️ Freelance projects, open source contributions, etc.</li>
+        </ul>
+        <div class="exp-stack">
+          <span class="exp-chip" style="color:var(--muted);">Add Skills</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Certifications & Achievements -->
+    <div class="section-label" data-reveal style="margin-top:3rem">Certifications & Achievements</div>
+    <div class="certs-grid" data-reveal>
+
+      <div class="cert-card">
+        <div class="cert-badge">IBM</div>
+        <div class="cert-name">Generative AI Virtual Internship</div>
+        <div class="cert-issuer">IBM Developer Skills Network</div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-badge">DSA</div>
+        <div class="cert-name">Competitive Coding & DSA</div>
+        <div class="cert-issuer">Various Coding Platforms</div>
+      </div>
+
+      <!-- ✏️ ADD: More certifications below -->
+      <div class="cert-card">
+        <div class="cert-badge progress">✏️ ADD</div>
+        <div class="cert-name">Your Next Certification</div>
+        <div class="cert-issuer">Issuing Body</div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-badge progress">✏️ ADD</div>
+        <div class="cert-name">Another Certification</div>
+        <div class="cert-issuer">Issuing Body</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 6 — PLAYGROUND
+═══════════════════════════════════════════════ -->
+<section id="playground">
+  <div class="container">
+
+    <div class="section-label" data-reveal>Interactive</div>
+    <h2 class="section-title" data-reveal>Playground <span>Demos</span></h2>
+    <p class="section-sub" data-reveal>Interactive widgets showcasing my AI development workflow and skills.</p>
+
+    <div class="playground-grid" data-reveal>
+
+      <!-- Demo 1: AI Pipeline -->
+      <div class="play-card">
+        <div class="play-icon">🔀</div>
+        <div class="play-label">AI Dev Workflow</div>
+        <div class="play-title">My AI Project Pipeline</div>
+        <div style="font-size:.8rem;color:var(--muted2);margin-bottom:.5rem">Click each stage to walk through my workflow:</div>
+        <div class="pipeline">
+          <div class="pipe-stage" onclick="activateStage(this, '📥 Data collected & preprocessed!')">📥 Data Prep</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-stage" onclick="activateStage(this, '🧠 Model trained with PyTorch!')">🧠 Model Train</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-stage" onclick="activateStage(this, '✅ Model evaluated & fine-tuned!')">✅ Evaluate</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-stage" onclick="activateStage(this, '🚀 Deployed with Gradio UI!')">🚀 Deploy</div>
+        </div>
+        <div class="pipe-active-status" id="pipe-status">Click a stage to begin</div>
+      </div>
+
+      <!-- Demo 2: Role Matcher -->
+      <div class="play-card">
+        <div class="play-icon">🎯</div>
+        <div class="play-label">Fit Scoring Engine</div>
+        <div class="play-title">Role Fit Scorer</div>
+        <div class="matcher-roles">
+          <div class="matcher-role" onclick="scoreRole(this, 95, 'Excellent — core AI/ML expertise')">AI / ML Engineer <span>→</span></div>
+          <div class="matcher-role" onclick="scoreRole(this, 93, 'Strong — Python & AI projects align')">Python Developer <span>→</span></div>
+          <div class="matcher-role" onclick="scoreRole(this, 90, 'Strong — Generative AI hands-on')">Generative AI Developer <span>→</span></div>
+          <div class="matcher-role" onclick="scoreRole(this, 85, 'Good — SDLC & OOP foundations')">Software Engineer <span>→</span></div>
+        </div>
+        <div class="match-score-bar"><div class="match-score-fill" id="match-fill" style="width:0%"></div></div>
+        <div class="match-score-txt" id="match-txt">Select a role above</div>
+      </div>
+
+      <!-- Demo 3: Chatbot -->
+      <div class="play-card">
+        <div class="play-icon">🤖</div>
+        <div class="play-label">Portfolio Agent</div>
+        <!-- ✏️ CHANGE: Replace YOUR NAME in the intro message below -->
+        <div class="play-title">Ask Me Anything</div>
+        <div class="chat-box" id="chat-box">
+          <div class="chat-msg bot"><strong>Bot:</strong> Hi! I'm Sajid Ali's portfolio agent. Ask me about skills, projects, education or availability!</div>
+        </div>
+        <div class="chat-input-row">
+          <input class="chat-input" id="chat-in" placeholder="e.g. What are your skills?" />
+          <button class="chat-send" onclick="sendChat()">Send</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     CTA BANNER
+═══════════════════════════════════════════════ -->
+<section id="cta">
+  <div class="cta-inner">
+    <div>
+      <div class="section-label" data-reveal>// open to opportunities</div>
+      <h2 class="section-title" data-reveal>Ready to build <span>production-grade AI?</span></h2>
+      <ul class="cta-bullets" data-reveal>
+        <li>End-to-end AI/ML model development & deployment</li>
+        <li>Generative AI apps with LLMs & Stable Diffusion</li>
+        <li>NLP pipelines, chatbots & text intelligence systems</li>
+        <li>Clean, collaborative, and well-documented Python code</li>
+      </ul>
+    </div>
+    <div class="cta-right" data-reveal>
+      <div class="cta-tech">
+        <span>Python</span><span>PyTorch</span><span>HuggingFace</span>
+        <span>Gemini</span><span>BERT</span><span>Gradio</span>
+      </div>
+      <a href="#contact" class="btn-primary">Let's Work Together ↗</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 7 — CONTACT
+═══════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+
+    <div class="section-label" data-reveal>Get in Touch</div>
+    <h2 class="section-title" data-reveal>Let's <span>Build Something</span></h2>
+
+    <div class="contact-grid">
+
+      <!-- LEFT: Contact Info -->
+      <div class="contact-left" data-reveal>
+        <p class="contact-tagline">
+          Open to new opportunities —
+          <span>Actively exploring AI/ML and Software Engineering roles.</span>
+          Based in Bangalore · Immediate joiner.
+        </p>
+
+        <ul class="contact-details">
+          <!-- ✏️ CHANGE: Replace with your real email -->
+          <li>
+            <span class="ci-icon">📧</span>
+            <div>
+              <span class="ci-label">Email</span>
+              <a href="mailto:sajidsa2003@gmail.com">sajidsa2003@gmail.com</a>
+            </div>
+          </li>
+          <!-- ✏️ CHANGE: Replace with your real phone -->
+          <li>
+            <span class="ci-icon">📱</span>
+            <div>
+              <span class="ci-label">Phone</span>
+              <span>+91 9234150551</span>
+            </div>
+          </li>
+          <!-- ✏️ CHANGE: Replace with your real LinkedIn URL -->
+          <li>
+            <span class="ci-icon">💼</span>
+            <div>
+              <span class="ci-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/sajid-ali-72b67736a/" target="_blank">linkedin.com/in/yourprofile</a>
+            </div>
+          </li>
+          <!-- ✏️ CHANGE: Replace with your real GitHub URL -->
+          <li>
+            <span class="ci-icon">💻</span>
+            <div>
+              <span class="ci-label">GitHub</span>
+              <a href="https://github.com/sajid07archh" target="_blank">github.com/yourusername</a>
+            </div>
+          </li>
+          <li>
+            <span class="ci-icon">📍</span>
+            <div>
+              <span class="ci-label">Location</span>
+              <span>Bangalore, India</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="social-links">
+          <!-- ✏️ CHANGE: Real URLs -->
+          <a href="https://www.linkedin.com/in/sajid-ali-72b67736a/" target="_blank" class="social-link">LinkedIn ↗</a>
+          <a href="https://github.com/sajid07archh"     target="_blank" class="social-link">GitHub ↗</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Contact Form -->
+      <form class="contact-form" data-reveal data-d="1" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-name">Name</label>
+            <input id="f-name" type="text" placeholder="Your Full Name" required />
+          </div>
+          <div class="form-group">
+            <label for="f-email">Email</label>
+            <input id="f-email" type="email" placeholder="you@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="f-role">Opportunity Type</label>
+          <select id="f-role">
+            <option value="">Select type…</option>
+            <option>Full-time — AI / ML Engineer</option>
+            <option>Full-time — Python / Software Developer</option>
+            <option>Internship — AI / ML</option>
+            <option>Internship — Software Engineering</option>
+            <option>Freelance Project</option>
+            <option>Collaboration / Open Source</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-msg">Message</label>
+          <textarea id="f-msg" placeholder="Tell me about the opportunity or project…" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" id="contact-submit">Send Message →</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <!-- ✏️ CHANGE: Replace YOUR NAME with your real name -->
+    <div class="footer-brand">&lt;Sajid Ali/&gt;</div>
+    <div class="footer-tagline">© 2026 Sajid Ali. All rights reserved.</div>
+    <div class="footer-copy">Software Engineer · AI Developer · Bangalore, India</div>
+  </div>
+</footer>
+
+
+<!-- External JS -->
+<script src="script.js"></script>
+</body>
+</html>
