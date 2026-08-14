@@ -15,23 +15,42 @@ window.addEventListener('scroll', () => {
 ───────────────────────────────────── */
 function toggleMenu() {
   const links = document.querySelector('.nav-links');
-  const isOpen = links.style.display === 'flex';
-  links.style.display      = isOpen ? 'none' : 'flex';
-  links.style.flexDirection = 'column';
-  links.style.position     = 'fixed';
-  links.style.top          = '64px';
-  links.style.left         = '0';
-  links.style.right        = '0';
-  links.style.background   = 'var(--bg)';
-  links.style.padding      = '1.5rem 2rem';
-  links.style.borderBottom = '1px solid var(--border)';
-  links.style.zIndex       = '998';
+  const hamburger = document.querySelector('.hamburger');
+  const isOpen = links.classList.contains('mobile-open');
+
+  if (isOpen) {
+    links.classList.remove('mobile-open');
+    hamburger.classList.remove('active');
+    document.body.style.overflow = '';
+  } else {
+    links.classList.add('mobile-open');
+    hamburger.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
 }
+
+// Close mobile menu when a nav link is clicked
 document.querySelectorAll('.nav-links a').forEach(a => {
   a.addEventListener('click', () => {
     const links = document.querySelector('.nav-links');
-    if (window.innerWidth <= 900) links.style.display = 'none';
+    const hamburger = document.querySelector('.hamburger');
+    if (links.classList.contains('mobile-open')) {
+      links.classList.remove('mobile-open');
+      hamburger.classList.remove('active');
+      document.body.style.overflow = '';
+    }
   });
+});
+
+// Close mobile menu on window resize past breakpoint
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 900) {
+    const links = document.querySelector('.nav-links');
+    const hamburger = document.querySelector('.hamburger');
+    links.classList.remove('mobile-open');
+    hamburger.classList.remove('active');
+    document.body.style.overflow = '';
+  }
 });
 
 /* ─────────────────────────────────────
@@ -45,18 +64,47 @@ const typingTexts = [
   'a Deep Learning Explorer',
 ];
 
-let ti = 0, ci = 0, deleting = false;
+let textIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
 const typedEl = document.getElementById('typed-text');
 
 function typeLoop() {
-  const cur = typingTexts[ti];
-  typedEl.textContent = deleting ? cur.slice(0, ci--) : cur.slice(0, ci++);
-  let delay = deleting ? 50 : 90;
-  if (!deleting && ci > cur.length)  { delay = 1800; deleting = true; }
-  if (deleting  && ci < 0)           { deleting = false; ti = (ti + 1) % typingTexts.length; delay = 400; }
-  setTimeout(typeLoop, delay);
+  if (!typedEl) return;
+  const currentText = typingTexts[textIndex];
+
+  if (isDeleting) {
+    typedEl.textContent = currentText.substring(0, charIndex);
+    charIndex--;
+  } else {
+    typedEl.textContent = currentText.substring(0, charIndex);
+    charIndex++;
+  }
+
+  let typingSpeed = isDeleting ? 45 : 85;
+
+  if (!isDeleting && charIndex > currentText.length) {
+    // Finished typing full word: pause before deleting
+    typingSpeed = 2000;
+    isDeleting = true;
+    charIndex = currentText.length;
+  } else if (isDeleting && charIndex < 0) {
+    // Finished deleting: pause briefly then move to next word
+    isDeleting = false;
+    textIndex = (textIndex + 1) % typingTexts.length;
+    charIndex = 0;
+    typingSpeed = 400;
+  }
+
+  setTimeout(typeLoop, typingSpeed);
 }
-typeLoop();
+
+// Initialize typing animation
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', typeLoop);
+} else {
+  typeLoop();
+}
 
 /* ─────────────────────────────────────
    SCROLL REVEAL
